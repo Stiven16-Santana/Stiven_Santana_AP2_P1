@@ -2,14 +2,16 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
+
+
 }
 
 android {
-    namespace = "edu.ucne.tarea_3_penalidades"
+    namespace = "edu.ucne.stiven_santana_ap2_p1"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "edu.ucne.tarea_3_penalidades"
+        applicationId = "edu.ucne.stiven_santana_ap2_p1"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
@@ -56,4 +58,5 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
+
 }
